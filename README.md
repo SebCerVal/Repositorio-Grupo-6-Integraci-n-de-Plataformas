@@ -1,7 +1,7 @@
 # Plataforma de Prospección y Validación de Soluciones Logísticas
-**Tu plataforma centralizada para prospectar empresas, descubrir necesidades y validar oportunidades de desarrollo tecnológico.**
+**Este es nuestro proyecto Disciplinar para otorgar una respuesta tecnologica a emprendedor que entrega Soluciones Tecnologicas a empresas.**
 
-*Grupo 6 — Servicio disciplinar: Integración de Plataformas (IPLACEX)*
+*Grupo 6 — Servicio disciplinar: Integración de Plataformas*
 Integrantes (Grupo 6)
 Efraín Padilla Pozo — Modelado BPMN (AS-IS / TO-BE) y configuración en Flowable.
 Benjamin Prieto Vallina  — Web Service Java y External Worker.
