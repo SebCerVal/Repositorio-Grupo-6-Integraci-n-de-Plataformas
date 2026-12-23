@@ -45,7 +45,7 @@ Este `README.md` refleja el avance actual del proyecto correspondiente a la **En
 | Modelo BPMN AS-IS (`BPMN/AS-IS.bpmn`) | ✅ Implementado | Modela la situación actual informal sin sistema centralizado |
 | Modelo BPMN TO-BE (`BPMN/TO-BE.bpmn`) | En desarrollo | Proceso mejorado con formularios y tarea de servicio |
 | Prototipo Flowable Enterprise + Forms | Pendiente | Validación inicial ejecutable en Work Sandbox |
-| Web Service Java + External Worker | Pendiente | Primer servicio REST/SOAP integrado al proceso |
+| Web Service Java + External Worker (`Proyecto-1/`) | En progreso | Servicio y worker implementados y probados por separado; falta la integración con Flowable |
 | Base de Datos SQL | Planificado | Persistencia de prospectos, contactos y resultados de pilotos |
 | Diagrama de Arquitectura (`Arquitectura/`) | Pendiente | Archivo fuente editable y vista general |
 | Actas y Videos (`Actas/`, `Videos/`) | Pendiente | Video emprendedor(a) y video técnico para el docente |
