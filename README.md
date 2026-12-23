@@ -1,12 +1,6 @@
 # Plataforma de Prospección y Validación de Soluciones Logísticas
 **Este es nuestro proyecto Disciplinar para otorgar una respuesta tecnologica a emprendedor que entrega Soluciones Tecnologicas a empresas.**
 
-*Grupo 6 — Servicio disciplinar: Integración de Plataformas*
-Integrantes (Grupo 6)
-Efraín Padilla Pozo — Modelado BPMN (AS-IS / TO-BE) y configuración en Flowable.
-Benjamin Prieto Vallina  — Web Service Java y External Worker.
-David Meza Jara — Base de datos SQL y documentación.
-Sebastian Nicolas Cerda Valenzuela - Videos Emprendedor y Docente.
 
 ![Flowable](https://img.shields.io/badge/Flowable-Enterprise%20%2F%20OSS%207.2-FF5722?style=for-the-badge&logo=flowable&logoColor=white)
 ![BPMN 2.0](https://img.shields.io/badge/BPMN-2.0-0052CC?style=for-the-badge)
@@ -102,6 +96,13 @@ Usuario / Emprendedor (Flowable Forms / Interfaz)
 | **Integración** | External Workers |
 | **Base de Datos** | SQL |
 | **Control de Versiones** | Git + GitHub (Monorepo) |
+---
+## **Grupo 6 — Servicio disciplinar: Integración de Plataformas*
+Integrantes (Grupo 6)
+Efraín Padilla Pozo — Modelado BPMN (AS-IS / TO-BE) y configuración en Flowable.
+Benjamin Prieto Vallina  — Web Service Java y External Worker.
+David Meza Jara — Base de datos SQL y documentación.
+Sebastian Nicolas Cerda Valenzuela - Videos Emprendedor y Docente.
 
 ---
 
