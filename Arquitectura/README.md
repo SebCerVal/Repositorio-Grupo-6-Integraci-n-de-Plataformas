@@ -51,5 +51,6 @@ Emprendedor -. [planificado] .-> Interfaz web propia (Entrega 2: reemplaza formu
 ## Incógnitas abiertas para validar con el emprendedor
 
 - **Reglas de negocio y viabilidad:** confirmar el umbral de viabilidad (promedio mayor o igual a 3 entre impacto, urgencia y factibilidad) y criterios de avance de oportunidades a pilotos.
+- **Prioridades y alertas:** si una oportunidad no es viable o un cliente queda sin respuesta, ¿prefieren descartarla automáticamente o dejarla en seguimiento futuro?
 - **Datos y persistencia real:** definir qué historial, auditoría y respaldos necesita conservar en base de datos para unificar el criterio técnico de cara a Entrega 2.
 - **Formularios e interfaz web:** levantar los campos obligatorios, estados de seguimiento y reportes que necesita ver antes de reemplazar los formularios de Flowable.
