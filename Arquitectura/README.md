@@ -1,6 +1,6 @@
 # Arquitectura — Entrega 1 (Grupo 6)
 
-![Arquitectura: Plataforma de Prospección y Validación de Soluciones Logísticas](Arquitectura_%20Plataforma%20de%20Prospección.png)
+![Arquitectura: Plataforma de Prospección y Validación de Soluciones Logísticas](modelo-integracion-to-be.png)
 
 Vista general de la solución de prospección y seguimiento de empresas en Talca, conectando el modelo de procesos BPMN con los componentes de `Proyecto-1` (estado al 23 de diciembre de 2026).
 
